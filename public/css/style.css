@@ -1,0 +1,12 @@
+body {
+  background: #f8f9fa;
+}
+.jumbotron {
+  background: linear-gradient(135deg, #343a40, #495057);
+  color: #fff;
+  border-radius: 8px;
+  padding: 2rem;
+}
+.card {
+  border-radius: 8px;
+}

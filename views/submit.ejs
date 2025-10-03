@@ -1,0 +1,19 @@
+<%- include('partials/header') %>
+
+<div class="container mt-5">
+  <h2>Submit a Secret</h2>
+  <% if (error) { %>
+    <div class="alert alert-danger"><%= error %></div>
+  <% } %>
+
+  <div class="card p-3">
+    <form action="/submit" method="post">
+      <div class="form-group">
+        <input name="secret" class="form-control text-center" placeholder="What is your secret?" />
+      </div>
+      <button class="btn btn-dark">Submit</button>
+    </form>
+  </div>
+</div>
+
+<%- include('partials/footer') %>
